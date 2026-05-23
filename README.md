@@ -65,7 +65,7 @@ GitHub URL
 
 ```bash
 # 1. Clone this repository
-git clone https://github.com/your-username/github-rag-chatbot.git
+git clone https://github.com/giabaow/github-rag-chatbot.git
 cd github-rag-chatbot
 
 # 2. Set your Google API key
