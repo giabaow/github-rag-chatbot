@@ -2,7 +2,6 @@
 
 > Chat with any public GitHub repository using Retrieval-Augmented Generation (RAG). Ask natural language questions and get grounded, code-aware answers — with exact file citations.
 
-![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red?logo=streamlit) ![LangChain](https://img.shields.io/badge/Orchestration-LangChain-green) ![ChromaDB](https://img.shields.io/badge/VectorDB-ChromaDB-orange) ![Docker](https://img.shields.io/badge/Deploy-Docker-blue?logo=docker)
 
 ---
 
