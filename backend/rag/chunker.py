@@ -1,4 +1,7 @@
-from langchain_community.text_splitters import RecursiveCharacterTextSplitter
+try:
+    from langchain_text_splitters import RecursiveCharacterTextSplitter
+except ImportError:  # older LangChain releases
+    from langchain_community.text_splitters import RecursiveCharacterTextSplitter
  
 # Language-aware separators split at logical code boundaries first
 SEPARATORS_BY_EXT = {

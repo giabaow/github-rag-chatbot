@@ -1,0 +1,162 @@
+{
+  "repo": "https://github.com/psf/requests",
+  "note": "Expected files were checked by hand against the repository source; evidence is a string that appears in an expected file. Questions avoid file names.",
+  "questions": [
+    {
+      "question": "Where is the retry and connection pooling logic for HTTP adapters implemented?",
+      "expected_files": [
+        "src/requests/adapters.py"
+      ],
+      "evidence": "max_retries"
+    },
+    {
+      "question": "How does the library handle HTTP basic authentication?",
+      "expected_files": [
+        "src/requests/auth.py"
+      ],
+      "evidence": "class HTTPBasicAuth"
+    },
+    {
+      "question": "How is Digest authentication implemented?",
+      "expected_files": [
+        "src/requests/auth.py"
+      ],
+      "evidence": "class HTTPDigestAuth"
+    },
+    {
+      "question": "Where are cookie jars created, merged and converted to and from dictionaries?",
+      "expected_files": [
+        "src/requests/cookies.py"
+      ],
+      "evidence": "class RequestsCookieJar"
+    },
+    {
+      "question": "Which exception is raised when a connection attempt times out?",
+      "expected_files": [
+        "src/requests/exceptions.py"
+      ],
+      "evidence": "class ConnectTimeout"
+    },
+    {
+      "question": "Where are readable HTTP status names such as not_found defined?",
+      "expected_files": [
+        "src/requests/status_codes.py"
+      ],
+      "evidence": "not_found"
+    },
+    {
+      "question": "How is the case-insensitive dictionary used for headers implemented?",
+      "expected_files": [
+        "src/requests/structures.py"
+      ],
+      "evidence": "class CaseInsensitiveDict"
+    },
+    {
+      "question": "Where are redirects followed and the redirect history tracked?",
+      "expected_files": [
+        "src/requests/sessions.py"
+      ],
+      "evidence": "def resolve_redirects"
+    },
+    {
+      "question": "How is a prepared request built, including its body?",
+      "expected_files": [
+        "src/requests/models.py"
+      ],
+      "evidence": "def prepare_body"
+    },
+    {
+      "question": "Where are proxy settings read from environment variables?",
+      "expected_files": [
+        "src/requests/utils.py",
+        "src/requests/sessions.py"
+      ],
+      "evidence": "get_environ_proxies"
+    },
+    {
+      "question": "Where is the top-level helper function for sending a GET request defined?",
+      "expected_files": [
+        "src/requests/api.py"
+      ],
+      "evidence": "def get("
+    },
+    {
+      "question": "Where is the location of the CA certificate bundle determined?",
+      "expected_files": [
+        "src/requests/certs.py"
+      ],
+      "evidence": "from certifi import where"
+    },
+    {
+      "question": "Which function collects system and library information for bug reports?",
+      "expected_files": [
+        "src/requests/help.py"
+      ],
+      "evidence": "def info"
+    },
+    {
+      "question": "Where are response hooks dispatched?",
+      "expected_files": [
+        "src/requests/hooks.py"
+      ],
+      "evidence": "def dispatch_hook"
+    },
+    {
+      "question": "How does the library guess the character encoding of a response body?",
+      "expected_files": [
+        "src/requests/models.py",
+        "src/requests/utils.py"
+      ],
+      "evidence": "apparent_encoding"
+    },
+    {
+      "question": "Where are multipart file uploads encoded?",
+      "expected_files": [
+        "src/requests/models.py"
+      ],
+      "evidence": "def _encode_files"
+    },
+    {
+      "question": "How are streamed response bodies read in chunks?",
+      "expected_files": [
+        "src/requests/models.py"
+      ],
+      "evidence": "def iter_content"
+    },
+    {
+      "question": "Where is the default User-Agent string built?",
+      "expected_files": [
+        "src/requests/utils.py"
+      ],
+      "evidence": "def default_user_agent"
+    },
+    {
+      "question": "How are username and password extracted from a URL?",
+      "expected_files": [
+        "src/requests/utils.py"
+      ],
+      "evidence": "def get_auth_from_url"
+    },
+    {
+      "question": "Which class persists cookies and default settings across several requests?",
+      "expected_files": [
+        "src/requests/sessions.py"
+      ],
+      "evidence": "class Session"
+    },
+    {
+      "question": "Where is the package version stored?",
+      "expected_files": [
+        "src/requests/__version__.py"
+      ],
+      "evidence": "__version__"
+    },
+    {
+      "question": "Which exception is raised when a response contains invalid JSON?",
+      "expected_files": [
+        "src/requests/exceptions.py"
+      ],
+      "evidence": "JSONDecodeError"
+    }
+  ]
+}
