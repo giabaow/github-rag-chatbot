@@ -1,0 +1,281 @@
+{
+  "summary": {
+    "hit@1": 0.7727272727272727,
+    "hit@3": 0.9090909090909091,
+    "hit@5": 0.9545454545454546,
+    "hit@10": 0.9545454545454546,
+    "mrr": 0.8424242424242425,
+    "questions": 22,
+    "retriever": "pipeline",
+    "repo": "https://github.com/psf/requests",
+    "chunks": 617
+  },
+  "details": [
+    {
+      "question": "Where is the retry and connection pooling logic for HTTP adapters implemented?",
+      "expected": [
+        "src/requests/adapters.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/adapters.py",
+        "src/requests/adapters.py",
+        "src/requests/adapters.py"
+      ]
+    },
+    {
+      "question": "How does the library handle HTTP basic authentication?",
+      "expected": [
+        "src/requests/auth.py"
+      ],
+      "rank": 3,
+      "top3": [
+        "README.md",
+        "src/requests/adapters.py",
+        "src/requests/auth.py"
+      ]
+    },
+    {
+      "question": "How is Digest authentication implemented?",
+      "expected": [
+        "src/requests/auth.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/auth.py",
+        "src/requests/auth.py",
+        "src/requests/auth.py"
+      ]
+    },
+    {
+      "question": "Where are cookie jars created, merged and converted to and from dictionaries?",
+      "expected": [
+        "src/requests/cookies.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/cookies.py",
+        "src/requests/cookies.py",
+        "src/requests/cookies.py"
+      ]
+    },
+    {
+      "question": "Which exception is raised when a connection attempt times out?",
+      "expected": [
+        "src/requests/exceptions.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/exceptions.py",
+        "src/requests/exceptions.py",
+        "src/requests/adapters.py"
+      ]
+    },
+    {
+      "question": "Where are readable HTTP status names such as not_found defined?",
+      "expected": [
+        "src/requests/status_codes.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/status_codes.py",
+        "src/requests/models.py",
+        "src/requests/models.py"
+      ]
+    },
+    {
+      "question": "How is the case-insensitive dictionary used for headers implemented?",
+      "expected": [
+        "src/requests/structures.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/structures.py",
+        "src/requests/models.py",
+        "src/requests/utils.py"
+      ]
+    },
+    {
+      "question": "Where are redirects followed and the redirect history tracked?",
+      "expected": [
+        "src/requests/sessions.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/sessions.py",
+        "src/requests/models.py",
+        "src/requests/sessions.py"
+      ]
+    },
+    {
+      "question": "How is a prepared request built, including its body?",
+      "expected": [
+        "src/requests/models.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/models.py",
+        "src/requests/models.py",
+        "src/requests/models.py"
+      ]
+    },
+    {
+      "question": "Where are proxy settings read from environment variables?",
+      "expected": [
+        "src/requests/utils.py",
+        "src/requests/sessions.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/utils.py",
+        "src/requests/utils.py",
+        "src/requests/utils.py"
+      ]
+    },
+    {
+      "question": "Where is the top-level helper function for sending a GET request defined?",
+      "expected": [
+        "src/requests/api.py"
+      ],
+      "rank": 2,
+      "top3": [
+        "src/requests/models.py",
+        "src/requests/api.py",
+        "src/requests/models.py"
+      ]
+    },
+    {
+      "question": "Where is the location of the CA certificate bundle determined?",
+      "expected": [
+        "src/requests/certs.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/certs.py",
+        "src/requests/adapters.py",
+        "src/requests/api.py"
+      ]
+    },
+    {
+      "question": "Which function collects system and library information for bug reports?",
+      "expected": [
+        "src/requests/help.py"
+      ],
+      "rank": 5,
+      "top3": [
+        ".github/CONTRIBUTING.md",
+        ".github/CONTRIBUTING.md",
+        ".github/SECURITY.md"
+      ]
+    },
+    {
+      "question": "Where are response hooks dispatched?",
+      "expected": [
+        "src/requests/hooks.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/hooks.py",
+        "src/requests/hooks.py",
+        "tests/test_hooks.py"
+      ]
+    },
+    {
+      "question": "How does the library guess the character encoding of a response body?",
+      "expected": [
+        "src/requests/models.py",
+        "src/requests/utils.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/models.py",
+        "src/requests/utils.py",
+        "src/requests/models.py"
+      ]
+    },
+    {
+      "question": "Where are multipart file uploads encoded?",
+      "expected": [
+        "src/requests/models.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/models.py",
+        "src/requests/models.py",
+        "src/requests/models.py"
+      ]
+    },
+    {
+      "question": "How are streamed response bodies read in chunks?",
+      "expected": [
+        "src/requests/models.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/models.py",
+        "src/requests/models.py",
+        "src/requests/models.py"
+      ]
+    },
+    {
+      "question": "Where is the default User-Agent string built?",
+      "expected": [
+        "src/requests/utils.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/utils.py",
+        ".github/AI_POLICY.md",
+        "src/requests/auth.py"
+      ]
+    },
+    {
+      "question": "How are username and password extracted from a URL?",
+      "expected": [
+        "src/requests/utils.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/utils.py",
+        "src/requests/auth.py",
+        "src/requests/models.py"
+      ]
+    },
+    {
+      "question": "Which class persists cookies and default settings across several requests?",
+      "expected": [
+        "src/requests/sessions.py"
+      ],
+      "rank": 2,
+      "top3": [
+        "src/requests/cookies.py",
+        "src/requests/sessions.py",
+        "src/requests/models.py"
+      ]
+    },
+    {
+      "question": "Where is the package version stored?",
+      "expected": [
+        "src/requests/__version__.py"
+      ],
+      "rank": null,
+      "top3": [
+        "tests/test_help.py",
+        "src/requests/help.py",
+        ".github/SECURITY.md"
+      ]
+    },
+    {
+      "question": "Which exception is raised when a response contains invalid JSON?",
+      "expected": [
+        "src/requests/exceptions.py"
+      ],
+      "rank": 1,
+      "top3": [
+        "src/requests/exceptions.py",
+        "src/requests/models.py",
+        "src/requests/models.py"
+      ]
+    }
+  ]
+}
